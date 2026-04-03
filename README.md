@@ -1,4 +1,4 @@
-# 🎵 Audio Player 2 - Modern Music Player
+# 🎵 Audio Player - Modern Music Player
 
 Um player de áudio moderno e elegante para Android, desenvolvido com **Kotlin** e **Jetpack Compose**.
 
